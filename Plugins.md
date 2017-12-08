@@ -64,3 +64,15 @@ class OutData():
 ```
 
 As you can see, the only data that will be sent to the shell wrappers is the very first data sent to the object. Don't call `print_data`, Awsumepy will call that on its own. Again, **it is important to understand the shell wrappers and how they parse data before manipulating this aspect of the Awsume workflow.** The shell wrappers are not extensible, only the part of Awsume that runs in Python.
+
+- [Add Arguments](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Add-Arguments)
+- [Handle Arguments](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Handle-Arguments)
+- [Get Config Profile List](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Get-Config-Profile-List)
+- [Get Credentials Profile List](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Get-Credentials-Profile-List)
+- [Get Config Profile](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Get-Config-Profile)
+- [Get Credentials Profile](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Get-Credentials-Profile)
+- [Handle Profiles](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Handle-Profiles)
+- [Get User Credentials](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Get-User-Credentials)
+- [Handle Gettting Role Credentials](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Handle-Gettting-Role-Credentials)
+- [List Roles and Users](https://github.com/trek10inc/awsume/wiki/Plugin-Function---List-Roles-and-Users)
+- [Post Awsume](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Post-Awsume)
