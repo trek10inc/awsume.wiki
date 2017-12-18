@@ -20,3 +20,4 @@ We're glad you're here, eager to learn more about Awsume. In this wiki you can f
     - [List Roles and Users](https://github.com/trek10inc/awsume/wiki/Plugin-Function---List-Roles-and-Users)
     - [Post Awsume](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Post-Awsume)
   - [TroubleShooting](https://github.com/trek10inc/awsume/wiki/Troubleshooting)
+  - [Changelog](https://github.com/trek10inc/awsume/wiki/Changelog)
