@@ -1,4 +1,4 @@
-## Awsume plugins, whaaaat?
+## Awsume plugins, what?
 
 AWSume is now extensible; you can write your own plugins to extend the functionality of AWSume to your needs.
 
