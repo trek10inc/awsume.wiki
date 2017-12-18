@@ -4,7 +4,9 @@ We're glad you're here, eager to learn more about Awsume. In this wiki you can f
 
 - Home (You're here!)
   - [Why though](https://github.com/trek10inc/awsume/wiki/Why)
+  - [AWS profile setup - HowTo?](https://github.com/trek10inc/awsume/wiki/AWS-Profile-Setup)
   - [What's AutoAwsume?](https://github.com/trek10inc/awsume/wiki/AutoAwsume)
+  - [Important things to Know!](https://github.com/trek10inc/awsume/wiki/Notes)
   - [Make your own plugins!](https://github.com/trek10inc/awsume/wiki/Plugins)
     - [Add Arguments](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Add-Arguments)
     - [Handle Arguments](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Handle-Arguments)
@@ -18,5 +20,3 @@ We're glad you're here, eager to learn more about Awsume. In this wiki you can f
     - [List Roles and Users](https://github.com/trek10inc/awsume/wiki/Plugin-Function---List-Roles-and-Users)
     - [Post Awsume](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Post-Awsume)
   - [TroubleShooting](https://github.com/trek10inc/awsume/wiki/Troubleshooting)
-  - [Important things to Know!](https://github.com/trek10inc/awsume/wiki/Notes)
-  - [AWS profile setup - HowTo?](https://github.com/trek10inc/awsume/wiki/AWS-Profile-Setup)
