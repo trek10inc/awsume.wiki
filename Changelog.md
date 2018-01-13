@@ -1,5 +1,14 @@
 # AWSume Changelog
 
+## [2.1.3] - 2018-1-12 - Bug Fix
+
+- Removes ^M from the shell script
+
+## [2.1.2] - 2018-1-12 - Profile listing output to stdout
+
+- Profile listing outputs to stdout instead of stderr, which is good for using with grep
+- Account numbers, when readily available from `mfa_serial` or `role_arn`, will be displayed in the listing too
+
 ## [2.1.1] - 2017-12-8 - Bug Fix
 
 - Fixes bug that incorrectly names the `AWSUME_PROFILE` environment variable
