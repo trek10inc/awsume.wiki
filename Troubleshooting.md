@@ -1,5 +1,8 @@
 # TroubleShooting
 
+- **AWSume is installed, but when I run it, my environment is not updating with my profile's credentials**
+  - This is most likely due to an issue with the alias. You should have an alias `awsume='. awsume'` to source the awsume shell wrapper. Usually, the installation of AWSume will put that alias declaration within one of your login files, so make sure that the alias exists within your login file, such as `~/.bashrc`, `~/.bash_profile`, etc.
+
 - **I'm getting an installation error, "fatal error: Python.h No such file or directory"**
   - This is an issue with `python-dev` not being installed on your system. Run your package manager to install `python-dev`, and make sure all of your packages are up-to-date before trying to install AWSume again.
 
@@ -8,3 +11,4 @@
 
 - **I'm using Pyenv and my terminal closes whenever I run AWSume**
   - This issue was fixed in release `1.3.1`. The issue is that the `awsume` command calls a shell script. Because of that, the way that Pyenv shims work, and the alias that sources AWSume, calling it would result in the shim, in bash, is sourced, and trying to execute python on a bash script, the terminal would close whenever running `awsume`. The solution implemented is to alter the alias to point to the `awsume` script within the `~/pyenv/versions/<VERSION>/bin/` directory, so that the `awsume` shim isn't being called anymore. 
+

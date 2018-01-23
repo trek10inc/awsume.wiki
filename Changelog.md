@@ -1,5 +1,9 @@
 # AWSume Changelog
 
+## [2.1.4] - 2018-1-22 - Bug Fix
+
+- Fixes compatibility issues with Git Bash / MINGW64
+
 ## [2.1.3] - 2018-1-12 - Bug Fix
 
 - Removes ^M from the shell script
