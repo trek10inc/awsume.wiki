@@ -16,7 +16,7 @@ We're glad you're here, eager to learn more about Awsume. In this wiki you can f
     - [Get Credentials Profile](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Get-Credentials-Profile)
     - [Handle Profiles](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Handle-Profiles)
     - [Get User Credentials](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Get-User-Credentials)
-    - [Handle Gettting Role Credentials](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Handle-Gettting-Role-Credentials)
+    - [Handle Gettting Role Credentials](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Handle-Getting-Role-Credentials)
     - [List Roles and Users](https://github.com/trek10inc/awsume/wiki/Plugin-Function---List-Roles-and-Users)
     - [Post Awsume](https://github.com/trek10inc/awsume/wiki/Plugin-Function---Post-Awsume)
   - [TroubleShooting](https://github.com/trek10inc/awsume/wiki/Troubleshooting)
