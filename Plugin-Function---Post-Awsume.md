@@ -21,7 +21,7 @@ from awsume import awsumepy
 
 class SomePlugin(IPlugin.IPlugin):
     def post_awsume_func(configProfileList,
-                         credentialsProfileList,.
+                         credentialsProfileList,
                          configSection,
                          credentialsSection,
                          userSession,
