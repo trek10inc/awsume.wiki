@@ -1,5 +1,9 @@
 # AWSume Changelog
 
+## [2.1.5] - 2018-2-5 - Bug Fix
+
+- Adds newlines around alias definition and auto-complete function declaration when adding to `.bashrc` and other login files
+
 ## [2.1.4] - 2018-1-22 - Bug Fix
 
 - Fixes compatibility issues with Git Bash / MINGW64
