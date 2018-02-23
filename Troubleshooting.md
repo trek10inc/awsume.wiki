@@ -11,4 +11,3 @@
 
 - **I'm using Pyenv and my terminal closes whenever I run AWSume**
   - This issue was fixed in release `1.3.1`. The issue is that the `awsume` command calls a shell script. Because of that, the way that Pyenv shims work, and the alias that sources AWSume, calling it would result in the shim, in bash, is sourced, and trying to execute python on a bash script, the terminal would close whenever running `awsume`. The solution implemented is to alter the alias to point to the `awsume` script within the `~/pyenv/versions/<VERSION>/bin/` directory, so that the `awsume` shim isn't being called anymore. 
-

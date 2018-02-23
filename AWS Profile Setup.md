@@ -57,3 +57,28 @@ aws_secret_access_key = wJalrXIneUATF/K7MDENG/jeuFHEnfEXAMPLEKEY
 aws_access_key_id = AKIAIOSFODNN7EXAMPLE
 aws_secret_access_key = wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
 ```
+
+Note: This isn't officially supported by AWS, but you may leave your `mfa_serial` out of your role profile, and AWSume will use the `mfa_serial` found in the role's source profile. This means that this:
+
+```ini
+[profile client-source]
+mfa_serial = arn:aws:iam::<account id>:mfa/client
+region = us-east-1
+[profile client-role]
+role_arn = arn:aws:iam::<account id>:role/admin-role
+source_profile = client-source
+region = us-west-2
+```
+
+will work just the same as this:
+
+```ini
+[profile client-source]
+mfa_serial = arn:aws:iam::<account id>:mfa/client
+region = us-east-1
+[profile client-role]
+mfa_serial = arn:aws:iam::<account id>:mfa/client
+role_arn = arn:aws:iam::<account id>:role/admin-role
+source_profile = client-source
+region = us-west-2
+```
