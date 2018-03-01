@@ -56,12 +56,12 @@ Now lets add some *real* functionality. Lets start by implementing our greeting.
 ``` python
 class SuperCool(IPlugin):
     # ...
-    def pre_awsume(args, app):
+    def pre_awsume(app, args):
         if args.greet:
-            print('Hello, user! Thanks for using my plugin!', file=sys.stderr)
+            awsumepy.safe_print('Hello, user! Thanks for using my plugin!')
 ```
 
-Note that we're directing output to `sys.stderr`. This is because `awsumepy` exports data to the shell wrappers through `stdout`, and we don't want to interfere with that.
+Note that we're using `awsumepy.safe_print` to display a message to the user. This is because `awsumepy` exports data to the shell wrappers through `stdout`, and a good way to ensure that we don't interfere with `stdout` is to print to `stderr`, which is exactly what the `awsumepy.safe_print` function does.
 
 ---
 
@@ -70,7 +70,7 @@ Lets impliment the custom `get-session-token` api call.
 ``` python
 class SuperCool(IPlugin):
     # ...
-    def get_user_session(args, app, profiles, cache_path, user_session):
+    def get_user_session(app, args, profiles, cache_path, user_session):
         if args.myGetSessionToken:
             try:
                 session = custom_get_session()

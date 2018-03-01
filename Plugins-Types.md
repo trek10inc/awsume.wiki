@@ -33,8 +33,8 @@ You can view the arguments AWSume adds with `awsume -h`.
 This is where AWSume will execute anything that needs to be handled before it starts running.
 
 - Parameters
-  - `args` : the command-line arguments
   - `app` : the AWSume app (See our documentation on the [app](https://github.com/trek10inc/awsume/wiki/Plugins-App))
+  - `args` : the command-line arguments
 - This function doesn't return anything.
 
 ---
@@ -91,8 +91,8 @@ This function is called after all aws profiles have been collected.
 This function makes the `get-session-token` api call to get user session credentials.
 
 - Parameters
-  - `args` : the commandline arguments
   - `app` : the AWSume app (See our documentation on the [app](https://github.com/trek10inc/awsume/wiki/Plugins-App))
+  - `args` : the commandline arguments
   - `profiles` : the collected aws profiles
   - `cache_path` : the path to the aws cli cache directory
   - `user_session` : the user session from the previously called `get_user_session` function call
@@ -108,8 +108,8 @@ If the api call fails and your plugin isn't handling the failure, raise `awsumep
 This function is called after the `get_user_session` function is called.
 
 - Parameters
-  - `args` : the commandline arguments
   - `app` : the AWSume app (See our documentation on the [app](https://github.com/trek10inc/awsume/wiki/Plugins-App))
+  - `args` : the commandline arguments
   - `profiles` : the collected aws profiles
   - `user_session` : the result of the final `get_user_session` function call
 - This function doesn't return anything.
@@ -121,8 +121,8 @@ This function is called after the `get_user_session` function is called.
 This function makes the `assume-role` api call to get the role credentials. It will only be called if the target profile is a role profile.
 
 - Parameters
-  - `args` : the commandline arguments
   - `app` : the AWSume app (See our documentation on the [app](https://github.com/trek10inc/awsume/wiki/Plugins-App))
+  - `args` : the commandline arguments
   - profiles - the collected aws profiles
   - `user_session` : the result of the final `get_user_session` function call
   - `role_session` : the role session credentials from the previously called `get_role_session` function call
@@ -138,8 +138,8 @@ If the api call fails and your plugin isn't handling the failure, raise `awsumep
 This function is called after the `get_role_session` function is called.
 
 - Parameters
-  - `args` : the commandline arguments
   - `app` : the AWSume app (See our documentation on the [app](https://github.com/trek10inc/awsume/wiki/Plugins-App))
+  - `args` : the commandline arguments
   - `profiles` : the collected aws profiles
   - `user_session` : the result of the final `get_user_session` function call
   - `role_session` : the result of the final `get_role_session` function call
@@ -152,8 +152,8 @@ This function is called after the `get_role_session` function is called.
 - This function is called after the target profile's credentials have been received. It is called after the app's data to be exported has been set.
 
 - Parameters
-  - `args` : the commandline arguments
   - `app` : the AWSume app (See our documentation on the [app](https://github.com/trek10inc/awsume/wiki/Plugins-App))
+  - `args` : the commandline arguments
   - `profiles` : the collected aws profiles
   - `user_session` : the result of the final `get_user_session` function call
   - `role_session` : the result of the final `get_role_session` function call
@@ -166,8 +166,8 @@ This function is called after the `get_role_session` function is called.
 This function is called in the case that the target profile isn't found.
 
 - Parameters
-  - `args` : the commandline arguments
   - `app` : the AWSume app (See our documentation on the [app](https://github.com/trek10inc/awsume/wiki/Plugins-App))
+  - `args` : the commandline arguments
   - `profiles` : the collected aws profiles
 - This function doesn't return anything.
 
@@ -178,8 +178,8 @@ This function is called in the case that the target profile isn't found.
 This function is called in the case that the target profile is invalid. A profile is valid if it is either a user profile with both `aws_access_key_id` and `aws_secret_access_key` or a valid role profile with both a `role_arn` and a `source_profile`.
 
 - Parameters
-  - `args` : the commandline arguments
   - `app` : the AWSume app (See our documentation on the [app](https://github.com/trek10inc/awsume/wiki/Plugins-App))
+  - `args` : the commandline arguments
   - `profiles` : the collected aws profiles
   - `profile` : the target profile
 - This function doesn't return anything.
@@ -191,8 +191,8 @@ This function is called in the case that the target profile is invalid. A profil
 This function is called in the case that the `get-session-token` api call fails. This could be due to MFA Authentication failure, invalid credentials, etc.
 
 - Parameters
-  - `args` : the commandline arguments
   - `app` : the AWSume app (See our documentation on the [app](https://github.com/trek10inc/awsume/wiki/Plugins-App))
+  - `args` : the commandline arguments
   - `profiles` : the collected aws profiles
 - This function doesn't return anything.
 
@@ -203,8 +203,8 @@ This function is called in the case that the `get-session-token` api call fails.
 This function is called in the case that the `assume-role` api call fails.
 
 - Parameters
-  - `args` : the commandline arguments
   - `app` : the AWSume app (See our documentation on the [app](https://github.com/trek10inc/awsume/wiki/Plugins-App))
+  - `args` : the commandline arguments
   - `profiles` : the collected aws profiles
   - `user_session` : the result of the final `get_user_session` function call
 - This function doesn't return anything.
@@ -216,7 +216,7 @@ This function is called in the case that the `assume-role` api call fails.
 This function should return a list of profile names for each "awsume-able" profile your plugin will add. This function is primarily used for adding profile names to AWSume's auto-complete.
 
 - Parameters
-  - `args` : the commandline arguments
   - `app` : the AWSume app (See our documentation on the [app](https://github.com/trek10inc/awsume/wiki/Plugins-App))
+  - `args` : the commandline arguments
 - Returns
   - a list of profile names
