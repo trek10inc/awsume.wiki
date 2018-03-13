@@ -1,5 +1,19 @@
 # AWSume Changelog
 
+## [3.0.3] - 2018-3-13 - Bug Fixes
+
+- Fixes writing __name__ under each profile
+- Fixes session expiration type as string when reading from cache
+- Adds more logs
+
+## [3.0.2] - 2018-3-09 - Bug Fixes
+
+- Fixes line endings
+
+## [3.0.1] - 2018-3-01 - Bug Fixes
+
+- Fixes writing alias multiple times
+
 ## [3.0.0] - 2018-2-28 - Bug Fixes, Refactoring
 
 - Refactored much of `awsumepy` and the plugin system to be more general and allow more types of plugins
