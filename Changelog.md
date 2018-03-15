@@ -1,5 +1,9 @@
 # AWSume Changelog
 
+## [3.0.4] - 2018-3-15 - Bug Fixes
+
+- Removes the dependency for `python-dateutil` which causes bugs with boto3's dependencies
+
 ## [3.0.3] - 2018-3-13 - Bug Fixes
 
 - Fixes writing __name__ under each profile
