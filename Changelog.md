@@ -1,5 +1,9 @@
 # AWSume Changelog
 
+## [3.0.9] - 2018-3-16 - Bug Fixes
+
+- Exports `AWS_REGION` and `AWS_DEFAULT_REGION` when using autoawsume
+
 ## [3.0.5-3.0.8] - 2018-3-15 - Bug Fixes
 
 - Renames `autoAwsume` to `autoawsume`
