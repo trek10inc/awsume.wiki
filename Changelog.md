@@ -1,5 +1,10 @@
 # AWSume Changelog
 
+## [3.0.5-3.0.8] - 2018-3-15 - Bug Fixes
+
+- Renames `autoAwsume` to `autoawsume`
+  - There were a few bugs with having an upper-case letter that would sometimes cause errors when trying to uninstall awsume, so we renamed it to be all lower-case
+
 ## [3.0.4] - 2018-3-15 - Bug Fixes
 
 - Removes the dependency for `python-dateutil` which causes bugs with boto3's dependencies
