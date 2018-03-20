@@ -1,5 +1,9 @@
 # AWSume Changelog
 
+## [3.0.10] - 2018-3-19 - Bug Fixes
+
+- Fixes datetime format for non-mfa required profiles
+
 ## [3.0.9] - 2018-3-16 - Bug Fixes
 
 - Exports `AWS_REGION` and `AWS_DEFAULT_REGION` when using autoawsume
