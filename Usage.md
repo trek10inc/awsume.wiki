@@ -1,5 +1,37 @@
 # AWSume Usage
 
+## How AWSume works
+
+AWSume works by setting environment variables to your AWS credentials. These are the environment variables that AWSume can modify:
+
+```
+AWSUME_PROFILE
+AWS_PROFILE
+AWS_DEFAULT_PROFILE
+AWS_ACCESS_KEY_ID
+AWS_SECRET_ACCESS_KEY
+AWS_SECURITY_TOKEN
+AWS_SESSION_TOKEN
+AWS_REGION
+AWS_DEFAULT_REGION
+```
+
+- `AWSUME_PROFILE`
+  - Contains the name of the profile currently AWSume'd
+  - Always set upon successful AWSume of a profile
+- `AWS_PROFILE`, `AWS_DEFAULT_PROFILE`
+  - Points to the AWSume-created profile in the `~/.aws/credentials` file, Used for the auto-refresher
+  - Set when running the auto-refresher
+- `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`
+  - Not set when run with the auto-refresher, otherwise will always be set
+- `AWS_SECURITY_TOKEN`, `AWS_SESSION_TOKEN`
+  - Temporary AWS credentials
+  - Set whenever MFA is required or the profile is a role
+- `AWS_REGION`, `AWS_DEFAULT_REGION`
+  - Set to the region specified in the target profile. If no region is specified, it will refer to the `default` profile's region. If no region is specified in that profile, it will not be set
+
+## Using AWSume
+
 This is something that changes from version to version.
 
 You can check the version with `-v`.
