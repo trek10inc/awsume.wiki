@@ -4,7 +4,7 @@
 
 AWSume works by setting environment variables to your AWS credentials. These are the environment variables that AWSume can modify:
 
-```
+``` bash
 AWSUME_PROFILE
 AWS_PROFILE
 AWS_DEFAULT_PROFILE
@@ -29,6 +29,28 @@ AWS_DEFAULT_REGION
   - Set whenever MFA is required or the profile is a role
 - `AWS_REGION`, `AWS_DEFAULT_REGION`
   - Set to the region specified in the target profile. If no region is specified, it will refer to the `default` profile's region. If no region is specified in that profile, it will not be set
+
+## Configuring AWSume
+
+AWSume stores global settings here: `~/.aws/awsume.json`. You can modify these settings through the AWSume cli, like this:
+
+``` bash
+awsume --config option_name option_value
+```
+
+So, if you wanted to disable colored output, you would run:
+
+``` bash
+awsume --config colors false
+```
+
+You can get some help on what settings are configurable like this:
+
+``` bash
+$ awsume --config-help
+OPTION  DESCRIPTION            VALUES
+colors  enable colored output  True or False
+```
 
 ## Using AWSume
 

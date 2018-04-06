@@ -1,5 +1,20 @@
 # AWSume Changelog
 
+## [3.1.0] - 2018-4-6 - Adds global options and color
+
+- Adds a global options
+  - A JSON file located here: `~/.aws/awsume.json`
+  - Stores AWSume's configuration options
+- Adds colored output (on by default)
+  - Can disable with `awsume --config colors false`
+  - Blue - Information
+  - Green - Success
+  - Yellow - Warning
+  - Red - Error
+- Modifies the `safe_print` function
+  - defined: `safe_print(text, end, color, style)`
+  - so you can pass color codes to print in color
+
 ## [3.0.10] - 2018-3-19 - Bug Fixes
 
 - Fixes datetime format for non-mfa required profiles
