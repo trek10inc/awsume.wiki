@@ -1,19 +1,47 @@
 # AWSume Changelog
 
+## [3.2.0] -2018-4-11 - Adds custom role session duration support
+
+- There are three ways to use AWSume to call `assume-role` with a custom `duration-seconds`, each with a different priority
+  - Using the `--role-duration` flag
+    - highest priority
+    - `awsume client-dev --role-duration 43200`
+    - This will call assume-role with the given value as the `duration-seconds` in the api call
+    - Must be between 0 and 43200 (setting it to 0 will always call assume-role without the duration-seconds)
+  - Setting a custom aws profile attribute
+    - medium priority
+    - Setting an individual profile's `role_duration` option will always use the extended duration when `awsume`ing that profile
+      ``` ini
+      [profile client-dev]
+      role_arn = EXAMPLE
+      source_profile = my-profile
+      role_duration = 43200
+      ```
+    - NOTE: *This is not a canonical AWS option*
+    - Setting to 0 will disable it
+  - Setting the global `role-duration` AWSume option
+    - lowest priority
+    - `awsume --config role-duration 43200`
+    - Setting this option will cause AWSume to always use the extended duration (unless the given profile option or cli flag is 0)
+    - Setting this option to 0 will disable it
+  - NOTE: *if the given role duration is more than the role's configured "Maximum CLI/API Session Duration", an error will be thrown and an attempt at calling `awsume` without a custom role duration will automatically be made*
+  - Custom duration role credentials will be cached and used on subsequent `awsume` calls (using a custom role duration) so long as they are valid and not yet expired
+- Updates the `--config-help` output to display the current settings
+- For plugins: Catches `botocore.exceptions.ParamValidationError` when calling `get-session-token` and `assume-role` and will raise the appropriate AWSume error
+
 ## [3.1.0] - 2018-4-6 - Adds global options and color
 
 - Adds a global options
   - A JSON file located here: `~/.aws/awsume.json`
   - Stores AWSume's configuration options
+  - Can configure an option with `awsume --config option_name value`
+  - Can list options and current settings with `awsume --config-help`
 - Adds colored output (on by default)
   - Can disable with `awsume --config colors false`
-  - Blue - Information
-  - Green - Success
-  - Yellow - Warning
-  - Red - Error
-- Modifies the `safe_print` function
+- For plugins: modifies the `safe_print` function
   - defined: `safe_print(text, end, color, style)`
-  - so you can pass color codes to print in color
+  - you can pass color codes to print in color
+  - backwards compatible with old definition `safe_print(text, end)`
 
 ## [3.0.10] - 2018-3-19 - Bug Fixes
 
