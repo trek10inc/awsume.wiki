@@ -27,6 +27,7 @@
   - NOTE: *if the given role duration is more than the role's configured "Maximum CLI/API Session Duration", an error will be thrown and an attempt at calling `awsume` without a custom role duration will automatically be made*
   - Custom duration role credentials will be cached and used on subsequent `awsume` calls (using a custom role duration) so long as they are valid and not yet expired
 - Updates the `--config-help` output to display the current settings
+- Disables colored output on Windows
 - For plugins: Catches `botocore.exceptions.ParamValidationError` when calling `get-session-token` and `assume-role` and will raise the appropriate AWSume error
 
 ## [3.1.0] - 2018-4-6 - Adds global options and color
