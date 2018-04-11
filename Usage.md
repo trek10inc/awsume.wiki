@@ -101,6 +101,36 @@ Set a custom `RoleSessionName` when making the `assume-role` api call with the `
 awsume --session-name auditing
 ```
 
+Make the `assume-role` api call with a custom duration-seconds
+
+- There are three ways to do this. Some methods have a higher priority than others, meaning that their input will be used over others when provided.
+  - Using the `--role-duration` flag
+    ```bash
+    awsume client-dev --role-duration 43200
+    ```
+    - This will call assume-role with the given value as the `duration-seconds` in the api call
+    - Must be between 0 and 43200 (setting it to 0 will always call assume-role without the duration-seconds)
+  - Setting a custom aws profile attribute
+    - medium priority
+    - Setting an individual profile's `role_duration` option will always use the extended duration when `awsume`ing that profile
+      ``` ini
+      [profile client-dev]
+      role_arn = EXAMPLE
+      source_profile = my-profile
+      role_duration = 43200
+      ```
+    - NOTE: *This is not a canonical AWS option*
+    - Setting to 0 will disable it
+  - Setting the global `role-duration` AWSume option
+    - lowest priority
+      ```bash
+      awsume --config role-duration 43200
+      ```
+    - Setting this option will cause AWSume to always use the extended duration (unless the given profile option or cli flag is 0)
+    - Setting this option to 0 will disable it
+  - NOTE: *if the given role duration is more than the role's configured "Maximum CLI/API Session Duration", an error will be thrown and an attempt at calling `awsume` without a custom role duration will automatically be made*
+  - Custom duration role credentials will be cached and used on subsequent `awsume` calls (using a custom role duration) so long as they are valid and not yet expired
+
 Start autoAwsume, an aws profile auto-refresher, for the given profile:
 
 ``` bash
