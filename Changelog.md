@@ -1,6 +1,10 @@
 # AWSume Changelog
 
-## [3.2.0] -2018-4-11 - Adds custom role session duration support
+## [3.2.1] - 2018-4-13 - Bug fixes
+
+- Fixes bug where credentials would be mixed up in the `-s` flag output
+
+## [3.2.0] - 2018-4-13 - Adds custom role session duration support
 
 - There are three ways to use AWSume to call `assume-role` with a custom `duration-seconds`, each with a different priority
   - Using the `--role-duration` flag
