@@ -1,5 +1,9 @@
 # AWSume Changelog
 
+## [3.2.2 - 3.2.3] - Bug Fix
+
+- When using the `-s` flag, it now properly checks to make sure the region is returned from awsume before displaying the commands to set your environment
+
 ## [3.2.1] - 2018-4-13 - Bug fixes
 
 - Fixes bug where credentials would be mixed up in the `-s` flag output
