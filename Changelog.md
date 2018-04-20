@@ -1,5 +1,10 @@
 # AWSume Changelog
 
+# [3.2.4] - Plugin Error Improvement
+
+- Doesn't display the entire dump of the traceback when an error occurs while loading plugins, will now only display the error message itself
+  - If the error is an `ImportError` due to a package not being installed, a custom message will be displayed to install that package
+
 ## [3.2.2 - 3.2.3] - Bug Fix
 
 - When using the `-s` flag, it now properly checks to make sure the region is returned from awsume before displaying the commands to set your environment
