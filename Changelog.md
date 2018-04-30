@@ -1,21 +1,21 @@
 # AWSume Changelog
 
-# [3.2.7] - 2018-4-27 - Bug Fixes
+## [3.2.7] - 2018-4-27 - Bug Fixes
 
 - Prevents installer from creating multiple alias when installing under multiple python versions with pyenv
   - The alias for pyenv installations will now look like this:
   - `alias awsume='. $(pyenv which awsume)'`
 
-# [3.2.6] - 2018-4-27 - Bug Fixes
+## [3.2.6] - 2018-4-27 - Bug Fixes
 
 - Ensures that safe_printing will print to `sys.stderr`
 
-# [3.2.5] - 2018-4-23 - Bug Fixes
+## [3.2.5] - 2018-4-23 - Bug Fixes
 
 - On installations with pyenv, uses correct pyenv root
 - Loads awsume options _after_ validating that the aws directories exist
 
-# [3.2.4] - 2018-4-20 - Plugin Error Improvement
+## [3.2.4] - 2018-4-20 - Plugin Error Improvement
 
 - Doesn't display the entire dump of the traceback when an error occurs while loading plugins, will now only display the error message itself
   - If the error is an `ImportError` due to a package not being installed, a custom message will be displayed to install that package
