@@ -1,5 +1,15 @@
 # AWSume Changelog
 
+# [3.2.7] - 2018-4-27 - Bug Fixes
+
+- Prevents installer from creating multiple alias when installing under multiple python versions with pyenv
+  - The alias for pyenv installations will now look like this:
+  - `alias awsume='. $(pyenv which awsume)'`
+
+# [3.2.6] - 2018-4-27 - Bug Fixes
+
+- Ensures that safe_printing will print to `sys.stderr`
+
 # [3.2.5] - 2018-4-23 - Bug Fixes
 
 - On installations with pyenv, uses correct pyenv root
