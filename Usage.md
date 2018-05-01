@@ -48,8 +48,9 @@ You can get some help on what settings are configurable like this:
 
 ``` bash
 $ awsume --config-help
-OPTION  DESCRIPTION            VALUES
-colors  enable colored output  True or False
+OPTION  DESCRIPTION            VALUES         CURRENT
+colors  enable colored output  True or False  True
+...
 ```
 
 ## Using AWSume
@@ -75,6 +76,12 @@ You can modify how AWSume collects the credentials for that profile. You can for
 awsume <profile_name> -r
 ```
 
+The `-u` flag will unset any AWS or AWSUME environemnt variable.
+
+``` bash
+awsume -u
+```
+
 The `-s` flag will display the commands that set the profile's credentials for the shell you're in.
 
 ``` bash
@@ -82,6 +89,21 @@ $ awsume <profile_name> -s
 export AWSUME_PROFILE=<profile_name>
 export AWS_SESSION_TOKEN=<session_token>
 ...
+```
+
+Combining the `-s` and `-u` flag will show the commands required to unset those variables.
+
+``` bash
+$ awsume -u -s
+unset AWS_PROFILE
+unset AWS_DEFAULT_PROFILE
+unset AWS_SECRET_ACCESS_KEY
+unset AWS_SESSION_TOKEN
+unset AWS_SECURITY_TOKEN
+unset AWS_ACCESS_KEY_ID
+unset AWS_REGION
+unset AWS_DEFAULT_REGION
+unset AWSUME_PROFILE
 ```
 
 List useful profile information with:

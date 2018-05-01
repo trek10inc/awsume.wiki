@@ -1,5 +1,11 @@
 # AWSume Changelog
 
+## [3.2.8] - 2018-4-30 - Bug Fixes
+
+- Creates a dedicated "Unset environment variables" flag
+  - `awsume -u` will now unset any AWS or AWSUME environment variables
+  - `awsume -u -s` will now show the commands required to unset any AWS or AWSUME environment variables
+
 ## [3.2.7] - 2018-4-27 - Bug Fixes
 
 - Prevents installer from creating multiple alias when installing under multiple python versions with pyenv
